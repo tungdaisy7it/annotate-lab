@@ -1,0 +1,14 @@
+{
+    "taskDescription": "",
+    "taskChoice": "object_detection",
+    "images": [],
+    "showLab": false,
+    "mode": "light",
+    "lastSavedImageIndex": null,
+    "configuration": {
+        "labels": [],
+        "multipleRegions": true,
+        "multipleRegionLabels": true,
+        "regionTypesAllowed": []
+    }
+}

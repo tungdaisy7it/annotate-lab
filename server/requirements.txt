@@ -1,0 +1,11 @@
+git+https://github.com/facebookresearch/segment-anything.git
+torch
+torchvision
+opencv-python
+supervision
+flask-cors
+pandas
+pillow
+requests
+zipp>=3.19.1 # not directly required, pinned by Snyk to avoid a vulnerability
+black

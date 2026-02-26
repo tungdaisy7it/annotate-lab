@@ -1,0 +1,15 @@
+version: "3.8"
+
+services:
+  vite-client:
+    build: ./client
+    ports:
+      - "80:80"
+  flask-server:
+    build: ./server
+    environment:
+      - CLIENT_URL=http://localhost:80
+    ports:
+      - "5001:5000"
+    depends_on:
+      - vite-client
